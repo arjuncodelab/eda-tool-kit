@@ -156,5 +156,9 @@ def run_eda_pipeline(csv_path):
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+if __name__ == "__main__":
+    path = sys.argv[1] if len(sys.argv) > 1 else "your_data.csv"
+    run_eda_pipeline(path)
 
